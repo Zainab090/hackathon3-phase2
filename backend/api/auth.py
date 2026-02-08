@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlmodel import Session
-from database.database import get_session
-from models.user import UserCreate, UserRead
-from services.auth_service import create_user, authenticate_user, update_user_last_login
+from src.database.database import get_session
+from src.models.user import UserCreate, UserRead
+from src.services.auth_service import create_user, authenticate_user, update_user_last_login
 from typing import Dict
 import jwt
 from datetime import datetime, timedelta

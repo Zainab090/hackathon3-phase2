@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException, status, Path
 from sqlmodel import Session
-from database.database import get_session
-from models.task import Task, TaskCreate, TaskRead, TaskUpdate
-from services.task_service import create_task, get_tasks, get_task, update_task, delete_task
-from api.auth_dependencies import verify_token
+from src.database.database import get_session
+from src.models.task import Task, TaskCreate, TaskRead, TaskUpdate
+from src.services.task_service import create_task, get_tasks, get_task, update_task, delete_task
+from src.api.auth_dependencies import verify_token
 from typing import List
 import uuid
 

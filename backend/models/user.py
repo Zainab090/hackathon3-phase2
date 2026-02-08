@@ -12,8 +12,12 @@ class User(UserBase, table=True):
     created_at: datetime = Field(default_factory=datetime.now)
     updated_at: datetime = Field(default_factory=datetime.now)
 
-    # Relationship to Tasks
+    # Relationships to Tasks
     tasks: List["Task"] = Relationship(back_populates="user")
+    
+    # Relationships to Chat models
+    chat_messages: List["ChatMessage"] = Relationship(back_populates="user")
+    conversations: List["ConversationContext"] = Relationship(back_populates="user")
 
 class UserCreate(UserBase):
     password: str
