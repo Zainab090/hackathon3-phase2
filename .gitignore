@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.venv/
+.ENV/
+
+# Environment variables
+.env
+.env.local
+.env.dev
+.env.prod
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.eggs/
+.coverage
+coverage.xml
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+
+# Frontend
+frontend/.next
+frontend/out/
+frontend/build/
+frontend/node_modules/
+
+# Testing
+.pytest_cache/
+.coverage/
+htmlcov/
+.nyc_output/
